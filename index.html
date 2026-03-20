@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>MY PORTFOLIO</title>
+   <link  rel="stylesheet" href="styles/portfolio.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"  rel="stylesheet">
+ 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="logo">MyPortfolio</div>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="container hero">
+    <div>
+      <span class="badge">Available for freelance</span>
+      <h1 class="title">Hi, I'm <span>PROSPER MICHAEL</span></h1>
+      <p class="subtitle">I build modern websites and apps that look amazing and perform fast.</p>
+      <div class="cta">
+        <a href="#projects" class="btn primary">View Work</a>
+        <a href="#contact" class="btn ghost">Contact Me</a>
+      </div>
+    </div>
+    <div class="avatar">
+      <img class="image-box" src="portfolio.img.jpeg">;
+    </div>
+  </header>
+
+  <section id="about" class="container">
+    <h2>About Me</h2>
+    <p class="subtitle reveal">
+      I am a Frontend Developer and Entrepreneur based in Nigeria, dedicated to building functional, high-performance web applications. My technical expertise centers on JavaScript, React, and Tailwind CSS, with a strong focus on clean code and efficient version control via GitHub.
+      Beyond software development, I am the founder of Prominent Codes and manage a retail business. This dual background gives me a unique advantage: I don't just write code; I understand how to build digital products that solve real-world business problems and attract customers.
+    </p>
+  </section>
+
+  <section id="projects" class="container">
+    <h2>Projects</h2>
+  <div
+     style="
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    margin-top:30px;
+    column-gap: 20px;
+    row-gap: 40px;
+    ">
+      <div>
+        <div style="height: 500px;" class="card-reveal">1fr</div>
+        <div class="project-div">project one</div>
+      </div>
+
+      <div>
+        <div style= "height: 500px;"  class="card-reveal2">1fr</div>
+        <div class="project-div">Project Two</div>
+      </div>
+
+      <div>
+         <div style="height: 500px;"  class="card-reveal3">1fr</div>
+         <div class="project-div">Project Three</div>
+      </div>
+   
+
+    </div>
+  </section>
+
+  <section id="contact" class="container">
+    <h2>Contact</h2>
+    <p class="subtitle reveal">Let's work together. Click below 👇</p>
+    <br>
+    <button class="btn primary" onclick="contact()">Say Hello</button>
+  </section>
+
+  <footer>
+    <p>© 2026 Prominentcodes</p>
+  </footer>
+
+  <script>
+    // Scroll reveal
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('show');
+        }
+      });
+    });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    function contact(){
+      alert('Email: your@email.com');
+    }
+  </script>
+</body>
+</html>
